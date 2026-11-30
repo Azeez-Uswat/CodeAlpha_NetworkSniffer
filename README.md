@@ -8,8 +8,6 @@ A basic network packet sniffer built in Python using Scapy, developed as Task 1 
 - Identifies protocol type (TCP, UDP, or other)
 - Displays source and destination IP addresses
 - Displays source and destination ports for TCP/UDP traffic
-- Extracts and prints raw payload data (where present)
-
 ## Technologies Used
 - Python 3
 - Scapy
